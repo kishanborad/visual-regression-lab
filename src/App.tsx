@@ -13,6 +13,7 @@ import { padToMatch } from './upload/imageLoader';
 import BottomTabs from './deploy/BottomTabs';
 import { DEFAULT_DIFF_SCRIPT } from './engine/diffScript';
 import { saveSettings, loadSettings, saveIgnoreRegions, loadIgnoreRegions, saveLastScenario, loadLastScenario } from './persistence/storage';
+import { ProblemBanner } from './ProblemBanner';
 
 export default function App() {
   const [config, setConfig] = useState<DiffConfig>(() => loadSettings());
@@ -110,6 +111,7 @@ export default function App() {
 
   return (
     <div className="h-screen flex flex-col bg-vr-bg overflow-hidden">
+      <ProblemBanner />
       {/* Header */}
       <header className="flex items-center justify-between px-6 py-3 border-b border-vr-border">
         <div className="flex items-center gap-3">
