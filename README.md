@@ -67,10 +67,6 @@ npm run deploy     # Deploy to GitHub Pages
 - Vitest (unit tests)
 - GitHub Pages (hosting)
 
-## AI tools
-
-Built with [Claude Code](https://claude.ai/code) as the AI copilot for code generation, agent-driven development, and automated testing workflows.
-
 ## Author
 
 Kishan Borad
